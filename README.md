@@ -128,5 +128,10 @@ Before anything was overwritten, `takeBusiest` copied the root, room 10, Library
 
 The Library record no longer appears in the vector because nothing in the vector holds it anymore. Its slot was overwritten, and the removed slot was only the duplicate. The saved copy in `top` is returned to the caller, which is how `main.cpp` prints `10 | Library | 9`. The record has been removed from the heap but not lost.
 
+
+Partial Dispatch
+
+Serving three rooms needs one O(n) heap build plus three O(log n) repairs, while sorting the whole directory needs a repair for every one of the n rooms, which is O(n log n).
+
 ## AI Use
 I used Claude to help the MD formatting in the README.md file. I also used Claude for help in making the test case in tests/student_tests.cpp. When making the student_tests.cpp file, Claude didn't take into account that it was in the tests folder, so I had to change the include line to ../RoomDispatch.h. I checked all outputted code by compiling it to make sure it compiles correctly, and validating the output myself. 
