@@ -35,24 +35,24 @@ Student tests file
 ## Tests and Results
 Running main.cpp does produce the desired output below.  
 
-10 | Library | 9
-11 | Cafeteria | 7
-52 | Media Center | 6
+10 | Library | 9\
+11 | Cafeteria | 7\
+52 | Media Center | 6\
 
 
 
 The validator result showed all tests passed.  
 
-PASS empty
-PASS one room, zero requests
-PASS two rooms
-PASS lecture example, stop after three
-PASS lecture example, drain the heap
-PASS ties by location and numeric ID
-PASS left child only during repair
-PASS already heap ordered, build only
-PASS unsigned boundary values
-9/9 checks passed
+PASS empty\
+PASS one room, zero requests\
+PASS two rooms\
+PASS lecture example, stop after three\
+PASS lecture example, drain the heap\
+PASS ties by location and numeric ID\
+PASS left child only during repair\
+PASS already heap ordered, build only\
+PASS unsigned boundary values\
+9/9 checks passed\
 
 
 
@@ -74,14 +74,14 @@ ACTUAL dispatch order (id | location | requests):
   5. 31 | Library | 5
   6. 7 | library | 5
 
-PASS: take 1
-PASS: take 2
-PASS: take 3
-PASS: take 4
-PASS: take 5
-PASS: take 6
-PASS: empty heap returns nullopt
-All tie tests passed
+PASS: take 1\
+PASS: take 2\
+PASS: take 3\
+PASS: take 4\
+PASS: take 5\
+PASS: take 6\
+PASS: empty heap returns nullopt\
+All tie tests passed\
 
 ## Analysis Questions
 First Dispatch Trace:  
