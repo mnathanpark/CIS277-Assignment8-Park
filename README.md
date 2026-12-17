@@ -37,7 +37,7 @@ Running main.cpp does produce the desired output below.
 
 10 | Library | 9\
 11 | Cafeteria | 7\
-52 | Media Center | 6\
+52 | Media Center | 6
 
 
 
@@ -52,7 +52,7 @@ PASS ties by location and numeric ID\
 PASS left child only during repair\
 PASS already heap ordered, build only\
 PASS unsigned boundary values\
-9/9 checks passed\
+9/9 checks passed
 
 
 
@@ -81,7 +81,7 @@ PASS: take 4\
 PASS: take 5\
 PASS: take 6\
 PASS: empty heap returns nullopt\
-All tie tests passed\
+All tie tests passed
 
 ## Analysis Questions
 First Dispatch Trace:  
